@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: messaging
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      username: root
+      password: Hexa@1234
+      database: messagingDb
+      uuid-representation: standard
